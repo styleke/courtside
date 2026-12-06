@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:41:39.676Z",
+  "generatedAt": "2026-12-06T03:11:37.663Z",
   "automaticSourceSync": false,
   "schedulerRunning": false,
   "configuredChannels": [],
@@ -10,7 +10,7 @@
       "automationEnabled": true,
       "status": "not-configured",
       "intervalMinutes": 30,
-      "lastAttemptAt": "2026-12-06T02:41:39.660Z",
+      "lastAttemptAt": "2026-12-06T03:11:37.648Z",
       "sourceName": "Baseline Today / Wikipedia contributors",
       "scope": "既有中网女单与上海男单对阵的完赛补全；不提供逐分直播、不发现日期、不更新排名或双打",
       "upstreamUpdateCadence": "daily",
@@ -25,7 +25,7 @@
       "sourceGeneratedAt": "2026-10-17T06:41:35.654Z",
       "execution": {
         "event": "workflow_dispatch",
-        "runId": "47599491200",
+        "runId": "47601952522",
         "workflow": "Check tennis data",
         "ref": "refs/heads/main"
       }
